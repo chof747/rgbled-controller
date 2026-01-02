@@ -7016,7 +7016,7 @@
 				(justify left)
 			)
 		)
-		(property "Footprint" "TerminalBlock:TerminalBlock_bornier-3_P5.08mm"
+		(property "Footprint" "Chof747_Connectors:CONN-TH_3P-P5.08_DB2EV-5.08-3P"
 			(at 261.62 118.11 0)
 			(effects
 				(font
@@ -7288,7 +7288,7 @@
 				)
 			)
 		)
-		(property "Footprint" "TerminalBlock:TerminalBlock_bornier-2_P5.08mm"
+		(property "Footprint" "Chof747_Connectors:CONN-TH_2P-P5.08_DB2EV-5.08-2P"
 			(at 127 34.29 0)
 			(effects
 				(font
@@ -9065,7 +9065,7 @@
 				)
 			)
 		)
-		(property "Footprint" "TerminalBlock:TerminalBlock_bornier-2_P5.08mm"
+		(property "Footprint" "Chof747_Connectors:CONN-TH_2P-P5.08_DB2EV-5.08-2P"
 			(at 125.73 62.23 0)
 			(effects
 				(font
@@ -10987,7 +10987,7 @@
 				(justify left)
 			)
 		)
-		(property "Footprint" "TerminalBlock:TerminalBlock_bornier-3_P5.08mm"
+		(property "Footprint" "Chof747_Connectors:CONN-TH_3P-P5.08_DB2EV-5.08-3P"
 			(at 210.82 118.11 0)
 			(effects
 				(font
@@ -11015,13 +11015,13 @@
 			)
 		)
 		(pin "1"
-			(uuid "c9f94ace-bd3c-4d64-832b-d337eebe03e8")
+			(uuid "c9f94ace-bd3c-4d64-832b-d337eebe03e9")
 		)
 		(pin "2"
-			(uuid "a5ef9bf3-da07-4587-bdea-59787c6e7d59")
+			(uuid "a5ef9bf3-da07-4587-bdea-59787c6e7d5a")
 		)
 		(pin "3"
-			(uuid "0eda9ea2-1247-41fc-b9a6-1c0100c13ef0")
+			(uuid "0eda9ea2-1247-41fc-b9a6-1c0100c13ef1")
 		)
 		(instances
 			(project "rgbled-controller"

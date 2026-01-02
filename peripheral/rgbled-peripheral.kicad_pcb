@@ -84,6 +84,7 @@
 		(pad_to_mask_clearance 0)
 		(allow_soldermask_bridges_in_footprints no)
 		(tenting front back)
+		(grid_origin 145.85 71.92)
 		(pcbplotparams
 			(layerselection 0x00000000_00000000_55555555_5755f5ff)
 			(plot_on_all_layers_selection 0x00000000_00000000_00000000_00000000)
@@ -1765,7 +1766,7 @@
 				(type solid)
 			)
 			(layer "F.SilkS")
-			(uuid "ba3f3557-bff7-407e-91a1-74e65fd7cede")
+			(uuid "ef14d179-5aa4-4076-8b16-92a44b02246e")
 		)
 		(fp_line
 			(start -0.75 -0.86)
@@ -1775,7 +1776,7 @@
 				(type solid)
 			)
 			(layer "F.SilkS")
-			(uuid "dd2f00c6-b563-41aa-93b6-0b6b92ef74bf")
+			(uuid "772afd3b-452a-46d9-8f49-4de4b4e7bcda")
 		)
 		(fp_poly
 			(pts
@@ -1787,7 +1788,7 @@
 			)
 			(fill yes)
 			(layer "F.SilkS")
-			(uuid "c6aed902-9afe-434a-88a4-453a55ed7535")
+			(uuid "fdf0cc24-a155-4c06-bf1f-4648fdfa33e5")
 		)
 		(fp_line
 			(start 1.2 1)
@@ -1797,7 +1798,7 @@
 				(type solid)
 			)
 			(layer "F.CrtYd")
-			(uuid "bc4d9ffe-7d97-42df-9c8b-3ea9c7071dcc")
+			(uuid "c9b1183c-8e5e-401a-a293-71e4bad679ef")
 		)
 		(fp_line
 			(start 1.2 -1)
@@ -1807,7 +1808,7 @@
 				(type solid)
 			)
 			(layer "F.CrtYd")
-			(uuid "986aa011-633d-4e5c-acc7-b8c2640648f4")
+			(uuid "d03fab2a-50d3-41ce-8142-631c1c41c4e8")
 		)
 		(fp_line
 			(start -1.2 1)
@@ -1817,7 +1818,7 @@
 				(type solid)
 			)
 			(layer "F.CrtYd")
-			(uuid "c3b34282-6774-47fd-9716-e6e4890a2d3a")
+			(uuid "14bb919f-478f-487f-aac7-8bd8878175a4")
 		)
 		(fp_line
 			(start -1.2 -1)
@@ -1827,7 +1828,7 @@
 				(type solid)
 			)
 			(layer "F.CrtYd")
-			(uuid "70c63be9-d4ab-4cd9-8a5a-2835a58fbeb5")
+			(uuid "b9e2da89-6311-40db-b3e5-509b9ffc0854")
 		)
 		(fp_line
 			(start 0.75 0.75)
@@ -1837,7 +1838,7 @@
 				(type solid)
 			)
 			(layer "F.Fab")
-			(uuid "258e93c6-231b-4d77-ad19-d32f33711ce6")
+			(uuid "e9e21870-0c3a-4d6f-829f-fc02688a03da")
 		)
 		(fp_line
 			(start 0.75 -0.75)
@@ -1847,7 +1848,7 @@
 				(type solid)
 			)
 			(layer "F.Fab")
-			(uuid "2dca6258-b8ed-401d-b33b-e6e74f43ca91")
+			(uuid "99efa7ad-209a-4b34-9cab-22deff142111")
 		)
 		(fp_line
 			(start -0.375 -0.75)
@@ -1857,7 +1858,7 @@
 				(type solid)
 			)
 			(layer "F.Fab")
-			(uuid "a4f43e69-cbac-417d-894f-24456378325c")
+			(uuid "c071166c-2cfd-47e4-8129-7b254b017cf3")
 		)
 		(fp_line
 			(start -0.75 0.75)
@@ -1867,7 +1868,7 @@
 				(type solid)
 			)
 			(layer "F.Fab")
-			(uuid "ab2972e2-4045-4480-a6f7-9cb31ced87ae")
+			(uuid "fdad2f9e-eed8-4f4d-bc84-dec5b25e0ea5")
 		)
 		(fp_line
 			(start -0.75 -0.375)
@@ -1877,7 +1878,7 @@
 				(type solid)
 			)
 			(layer "F.Fab")
-			(uuid "3db6ba1a-de05-45e7-bdb4-1e597abb6712")
+			(uuid "8e2fbb0d-1150-4aaf-b739-faa3cfd0e56c")
 		)
 		(fp_text user "${REFERENCE}"
 			(at 0 0 0)
@@ -1930,7 +1931,7 @@
 			(net 0)
 			(net_name "")
 			(layer "F.Cu")
-			(uuid "0845e444-2ce6-47cc-a6eb-17faae4172a1")
+			(uuid "a741591c-e0d4-4fd8-aa52-cd9713b57556")
 			(hatch edge 0.508)
 			(connect_pads
 				(clearance 0)
@@ -1962,7 +1963,7 @@
 			)
 		)
 		(embedded_fonts no)
-		(model "${KICAD9_3DMODEL_DIR}/Sensor_Humidity.3dshapes/Sensirion_DFN-4_1.5x1.5mm_P0.8mm_SHT4x_NoCentralPad.step"
+		(model "${USERMODELS}/3dmodels/DFN-4_L1.5-W1.5-P0.8.step"
 			(offset
 				(xyz 0 0 0)
 			)
@@ -1970,7 +1971,7 @@
 				(xyz 1 1 1)
 			)
 			(rotate
-				(xyz 0 0 0)
+				(xyz -0 -0 -0)
 			)
 		)
 	)
@@ -5166,7 +5167,7 @@
 		(end 85.7 71.92675)
 		(stroke
 			(width 0.1)
-			(type default)
+			(type solid)
 		)
 		(layer "Edge.Cuts")
 		(uuid "41402997-2e42-46e2-bba0-741d3db7f54e")
