@@ -6586,7 +6586,7 @@
 		(layer "Edge.Cuts")
 		(uuid "fd6f0008-009a-4e24-9c4d-62a1511624a9")
 	)
-	(gr_text "Button Peripheral v1.0\n(c) 2025 chof"
+	(gr_text "Button Peripheral v1.1\n(c) 2026 chof"
 		(at 183.5 56.9 0)
 		(layer "F.SilkS")
 		(uuid "c5a4f55f-e970-41be-af2e-d2e3c5a1c267")

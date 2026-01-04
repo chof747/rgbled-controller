@@ -39,4 +39,5 @@ The WiFi controller is also ammended by a peripheral board that contains:
 
 ## Revision History
 
-**V1.0** - send to production 26.07.2025
+**V1.0** - send to production 26.07.2025; assembled 31.08.2025
+**V1.1** Changes: Added strong pull ups to buttons (4k7 resistors)
